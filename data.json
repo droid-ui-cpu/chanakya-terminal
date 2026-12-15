@@ -640,6 +640,124 @@
   ],
   "signals": [
     {
+      "date": "15 Dec 2026",
+      "category": "PLI Allocation",
+      "title": "PLI 2.0 Buzz Lifts Dixon Technologies Ltd Shares - Kotak Neo",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: DIXON",
+      "stage": "STAGE 3",
+      "badge": "badge-stage3",
+      "dynamic_tickers": [
+        "DIXON"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbDBHNnB2TDVWV3ZzX2lNWGM3d2JESG5xS2poVTl5c1kwUnJRZVBld2F6c1lkc1FzT0xQeHExM0RDQVdRNl9nWXR0ak1MNGFTSjc4elZNWWd1T2RRel90cVhoaUpzWkR3eHRYZlh3dk5UbE0tZTVwZWFvNnJKMUdvM3ZENEs3UmVULXNXSjdn?oc=5"
+    },
+    {
+      "date": "15 Dec 2026",
+      "category": "PLI Allocation",
+      "title": "Mobile PLI scheme generates ₹25,000 crore in direct tax: Ashwini Vaishnaw - electronics.economictimes.indiatimes.com",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 3",
+      "badge": "badge-stage3",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRkUzNEtoaTdVWmlEdHMxdzFZU2xPbXI1TC1vUlppWHhWNmZGRGhNMVMzVGZDU3lVZDF6SGJDMnFJRjBDY2ZiSExKVmNCYWhrNUxaZGZGUXVIdkZKS2N6QVQxdzM3SmpKcGlTbmIxNmlIY0JjYmZTVElKY1dVdXY3YWQwWTM1LS1fcVRnWXFqMVJiYkw3dlkwaldRY1cwbHVuSlFBVXhPV2R0NW9rV0l4Y2ZwNG5oZ3JSSXp4a0JLWjlaVmsyVnVqM2FpRk9fa1ZLaWs4OGV0VWFMZGN1SkdFbnp0V1ZxNkl3c1HSAe8BQVVfeXFMTjdUTWhWV2NCM1RLQTFBbU4yRGx3ZlZFN29EOXA0ZkxpSlpJUVJBZ3Z5WWZVZjZxZ0JiaUNyekM0YW1IeFYtWTlhODlRSWV4allyVDVtOVozSUFmU3dvRGFYTDdXOVhxb0psajhXZUIxM05sMU1PSFktMC1KYVhJQzlRdTFrV0hwTHlIOVRqNW5ZOF80cVBHU2R6dW5RTF9lb0cwMWhpVzBJdFJneUNYSmhOdi1DR3RnNjNJbjlfajNlLTdSaENaSUlEbG1aN2wweHRGeVBZZVlGRGY1bEVqQVpCUzBhYk9yNEZKMkxxaGM?oc=5"
+    },
+    {
+      "date": "15 Dec 2026",
+      "category": "General Policy",
+      "title": "Waaree Renewable Q2FY27 Results: Net profit falls 30% to ₹81.48 crore - scanx.trade",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: WAAREE",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "WAAREE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaHgwTWdiWXh5LTVXS193NDZSbWhralpQb0lzTUk2SjRTdUI4LXd2YzgtUkJrZGtfOThZWDJVT3JTNGZVVHp1aHYzeHkyblFzbExsN1Y1WEh2Vzd4eTRsbkZyZGM5blBEdEhCYWxhOENlNVdmNTFyajFtTTNwMVNOZW9keERISVIwSDhoZ3V6aEN1U2dzNUlvOTNJbFpna1hoRnpnNDRNdXZVZTBCdjAzZG4wbGYwUE9MX0VPcFdXM2Q4dw?oc=5"
+    },
+    {
+      "date": "15 Dec 2026",
+      "category": "General Policy",
+      "title": "Waaree Renewable Technologies names new chief executive in India - Solarbytes",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: WAAREE",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "WAAREE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGl1b3ZFSE5QR3BzOHJEOVdldm4xdUpmTkx1alNCU044YUtVV19RQTFJMVlxd0hnMTc4U3BqTm43OFpMWTBRVTd4RDI3V0V6aEVuLXQ5eHlGVWhOVmFoTjR3S251V3phbjVGbjU0alJMM0gyTlFWd0k1WnpwbkdkcmJJS2pUSlN0QlZhX1ZJd0ZvVEw4eGNyblBPWjh0ZV9pNWRsT3JWSEE0bUFXVWhlbnVtQUtmallxSVkw?oc=5"
+    },
+    {
+      "date": "15 Dec 2026",
+      "category": "General Policy",
+      "title": "India-US trade deal protects domestic apple growers, says Piyush Goyal - Kashmir News Observer",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc2RFQm9QTndTcGxyZUU1czJVZjhXb1dwUVVURHBCcmw5RjBMX1V5d3dSSUw5bWd0WkdJNnFJUGJTNTlUX3pEZW1neFMxQmhCa2lOTTFTT2lGNGN1YzRmd0sySi1VTkttYzFIc0c4dHhZOG1VcWk0RkxGdUhJRmozYzdidG5FYWlGYk1DYTFndTM4NzdwbnExRjlXM3JMYWViRnpYSWR2UUZFZVhueE9Hd1lpNUNEaVctVVF0OHVqTVZUdnlLUmJV?oc=5"
+    },
+    {
+      "date": "15 Dec 2026",
+      "category": "General Policy",
+      "title": "India-US Trade Deal: Piyush Goyal Says $500 Billion Purchase Plan Is Not Legally Binding - Kotak Neo",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQU5VUElsVVQ1dmpoclNWTWR6X1RBYktobjlHU2F0c2syZWp0eWlOYWtEcWtVQk5ua3NvSkVMX2pqWUc1eVQ4dmRNWjhQT2dUaWVQMjNUeWl3UXdOWmhLaGN3MGo5X2FTUUx1SXVkTE16dkJYSXN1TlhnSDljQ3FxUHJGVFQxTE13V2c4bHFxVWhFWG1JdG9lVG13a1RBWXAwNlhCbVkzNHpWcmZHQVBySVdEOEZYOEdHZldZSFNlRGU3cWdndjY3VFFqXzFVcFR3Yk43MTkxOHdqTHNM?oc=5"
+    },
+    {
+      "date": "15 Dec 2026",
+      "category": "General Policy",
+      "title": "India-US trade deal: $500 bn purchase plan an intent, not binding commitment, says Piyush Goyal | What it means - Livemint",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdzN0X1gzUGVXTmRIbTNvWTYxbkJhZFktS3JJdjNSQUFDWXVySTZrR1NjbDJxd1QtM2J2QkVybEhibFBhdHNKWHlmTGdwTF9BRGVzdnVZNG5Bb1dpdDBIUkkzeWZkV0daODV4UUdiQ0N5djdzOTRRclBkTkV1aTNrTjBHQzh4ckREa3JYbms3TXpvaGRwUzdMeTlDSk1uS1N6OEJLYzljWWFGcjA0WEg0QnhBYzRwVWxubUJlZ0ZMQ3QzbU41YmItRDJfeVExekN0c0tVcVYycW1xbm5iaEJVLWNyOFZCNjRDY25FcDBrV3V3d9IB9wFBVV95cUxOTTdzbUxyMjRLbWNtLWlsdkJmYmlHSmdHNHd2azZ6OEtXRTdFWFd0dmNwLTQybk9jeUhwSU55Ry1FY29OTlhVOVlra2tlVlA5NnlTWE05emZYX0FBSC1GRFJjcTNtajNkOFItb3NjOWc2MkMxdzZzR3hYMHFfWWhMZjZOemw1Ymk5MC1CVXBqbExuZEVKUnZkdHVFOXhCRUZuR2VxMkZoR09fYWVCcXJUcUZRbzlfRHdRb0RvTmt0aWZPcTJhS1p2QTl3VEhTTzNHd2oxVkIxbXdWV25YZFJSWldPMjhvRGFrRHpVd0x5T3lRaXhuZnFr?oc=5"
+    },
+    {
+      "date": "15 Dec 2026",
+      "category": "PLI Allocation",
+      "title": "HAL and Indian Aerospace Suppliers Eye Growth as US Lifts Section 232 Tariffs on Selected Aircraft and Parts Amid Strong Domestic Demand - Defence.in",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
+      "stage": "STAGE 3",
+      "badge": "badge-stage3",
+      "dynamic_tickers": [
+        "HAL"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPY0NKUVljMFI1d1pnVVU1ZkRJVng2VWJ0a2N4b0h6YVlMYTZNN05DczJoQ25WVGY4R0swNUhlOWVNbnk2MFo5bnd1QlZabmtyWnUwSndaaldLVm1lTDJrTlVqdlBIYmNpOUxIZ1J5UGY3aUhyQjV4dC0wLXoweTVLSFFhX1FrNjM1Z2d6ZUF3RXNmN3Z4WEt1U09jUjNWb1ZTbHhOanNEdXlwVC1iZlUwdEpNYkxDcWZMVTZTSmo0SVo5Uld5TVNCNGdybWljS2tjQmd2RmFCbXZjRW50MTZJbW0zOGltWGstQ3hmQVhqMGNHcmtrbFA1UXpfb0ZFQ1k?oc=5"
+    },
+    {
+      "date": "15 Dec 2026",
+      "category": "General Policy",
+      "title": "After 1,264% rally in 7 years, this PSU stock eyes eighth straight annual gain; Geojit sees more upside. Should you buy? - Livemint",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVFRJYmNfUnNfZ3hjNW5fVGlib2hFeUlCLXJ5WDAwNjYtOTdzYTc3Zlp2c0NndWRfY0ZRaWhmekladHJpWDdJSjlLd0ktLVg5ZHhrYzlyUDNmTVpwLXl6M3YzdHk2a3VsNUxuclgyc0xqeVhxbVRXa3dsQ0J6dzlkMUNtckFuVjNmc0RwNnVCVmZsUWdPcFJuUzVMNk9QQ1VjdEUxMjd2RklLd29lMG1tRHNfTmw2RTFQazlwZXZpTFdPUEJiSjRVWWtKWHU4bEpKRVdQT3BobFlJeXV0WXZSY09OWUhaalRKMmpZM1pvV1lyazYxaFRNelZTcXlGUzViZFdHWno5NGg5TTdrWWN2ak5FY9IBmAJBVV95cUxNd0tqaTBtUnZqaUlwUU5Wc1dvaWZuQ1BnTWx0RHZma1N4YWFwM3NSTnpQbmJkOWhoUWdDcFJ5OWFRRVBjUDFXcUFaMjEzaUNCMFFYUXRSSlRZZlAxU2lyRjBvT3g0ekZWV0YzQWYtYWtEZ3lPa1FMZ0JfWndwU1NtcUI2d29WT0pqUEF2ZndxRkwtRm5WRzB0dUk3MU5ocXA0S3hwV0steFJ1bnhxRWZ6ZTRzNHhSdlltM0pUWHEyVHc1LVZ0YVo4SXg3ZlBsQXBCSGJ6LWt3X2tWU3YybXByREZGTE1waEY3TWt1VGoweERsdE11NDEwM2ZkcFN5UG5hdFBaRkdRaVdhejB2Ul9FdHp6d3c1UXRH?oc=5"
+    },
+    {
+      "date": "15 Dec 2026",
+      "category": "General Policy",
+      "title": "India to assess readiness before raising petrol ethanol blending to E25 or beyond: Hardeep Puri - ChiniMandi",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmdIbnlGTUh0Yk1yZmNyYWtEcGNNeDRySElxZjVLYm42eW1YZjdNUkJVUGVhMlZRR0hPbE9nV1RBYkFGTkNScDlBVjRxcnZWc1Q1Sk5iMWsxd1F2amk5eFh6dnFLclV3X2dsOXgwa1pXWlk1Q3o0WkZRaGFyemM3LTNGQ1QyZzhkSWNiaUdTbUFaNzJuWkV2aTR2X04xZ0syOHBjSEZQMWxaXzFGNmU0REctcnREb2tDdWNYSUtwSQ?oc=5"
+    },
+    {
       "date": "14 Dec 2026",
       "category": "General Policy",
       "title": "Ashwini Vaishnaw has a big ask for Japan's chip giants: Make semiconductor equipment in India, train local - The Economic Times",
@@ -1712,118 +1830,6 @@
       "badge": "badge-cyan",
       "dynamic_tickers": [],
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRGlIc1dhaTUyRGNEWWpoR0VYWGNrQ1YwTkNya01ybUZkNWEyTWpGXzFfay15TlloM20xM2k5cHN0NkRzaGxick9hV05iRFA0TUlVbUZyYUQyV2dMOV9HQlhtcFBsMG8xOGhHVFF6NEdxWG1vLW94d0gtNHpqLW9VVzNhc2FkdjJHV2VVaE5yNXlBM0FoYUJFSXJmY2VGOXY3cXRqMVR0aUx2N2xaaHhSZHhRSVgwTmlaaDJtcjRYQnhDeHZWQ0d4LTg4LXFMM3NrR0ZDUTdVSXVjOFBZZFdBYm5LMDNRcWRaam5HUDNqVko2UQ?oc=5"
-    },
-    {
-      "date": "27 Nov 2026",
-      "category": "General Policy",
-      "title": "EMS Limited Secures ₹25.96 Cr NHAI Contract for Hatnoor Fee Plaza in Maharashtra - FlipItMoney",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSjQzS1QwN2tkUnNhdGRoWTFBUjZhdGJXdVhjMGlOaXNpbXZOVFVHWUpicWQxS0MzeVpWVnlnTFd3UTU1NXluQVhldW9OZlJYdXZoUWtYQzltS0w1cWpRWjh3VTl2MlpfVlZjRm1JWUV1T0FIMFpyVzltZnBLNGMzQUZGeW8xNjhRTUZTMmR2bEw4UkZ5VU5lVXFYY1pRMzVZdU9MMFg5eWhUVDQ?oc=5"
-    },
-    {
-      "date": "26 Nov 2026",
-      "category": "General Policy",
-      "title": "Four semiconductor plants to be ready in India this year, says Ashwini Vaishnaw - DD News",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOU9TMzJEUXlIMGRrUXA2WEZraXJJbFp0VUZBY0U3bHZ3QWdFUi0tZmw5Q3BiV0JQR1FjYkk5dGplMEFPOVZHQ2RxLXhoVEZaS1VuSk1JYUJFYnZDWnphTTR0Z1pFcjlLcUxIQ2NkOVBKSWw3d3hsY3RsTzdUc3NsTE50bjR6MU5mVVZFaHZzOFV4RzFsTS1lNE50eFJXZEhvVC1aOFh2NA?oc=5"
-    },
-    {
-      "date": "26 Nov 2026",
-      "category": "General Policy",
-      "title": "MNRE seeks industry views on cybersecurity standards for green hydrogen electrolysers - ET EnergyWorld",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY1Y5V3o1M0g4Q0FaVUFsSjZzTmp6VlZKVkVqck9mbU4zOHBpRG9jX29kS1AySzZmazl0MTlVT2ZUbk00R0dHeVVMb0VpQ09EbDJOYlEyMWN5clJfeTg3dWZTcW9La2pBUzllcHR3UTBLRWdWWUdUcUVaNVl6U3B2Z2piR3E3RkRTSHFRcGlTdGJSejNhNlctb2J0ck9mWkJvdWlwT0tQVW9fY2cxdE04ZGljdE5uY0ZING1YZDFPY0VZTHRPUTRPVmpiMmM2VlA5TDRMeERoYjkxTHlhTUxvcFVfTmVPX1lRNXfSAe8BQVVfeXFMUDJ3Z2RxSFRWQktFSm44d0VKWWstRGFTWk1ZR2tYNVIzdEdWQ29NZzdCQXNHTjlMbXV6d005ZS1URk8tdnJtNGlxbGYzekVkc0ZYaWVtRVpLQzM0WmtadlItd3hUSE9la0ZlNzJoNFdNdzU0dEh3SlZtWThxTHdSU0c4WG9NREs1c3FZQXJpc3NCYzZlVmNVTnhPYWdrbGp0S0ZPa2xBUFFJdnZhVGdJbE1RMV8tejIyWWVZczdsYTJDRzFFTmNJZVQyZDI2WXYzSFhDOEgtVnMyYk0ybTNWV0QtZW5KUkFfXzg4SzhlaUk?oc=5"
-    },
-    {
-      "date": "26 Nov 2026",
-      "category": "Visit / Inauguration",
-      "title": "Pralhad Joshi to inaugurate Windergy India 2026 in Chennai on October 8 - DD News",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-stage1",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQem00cW1uZGJNV3RRdmtiRUlpcWVOWjJ3QVZBWWpsRHJvM1N4Nmxubk5xNUlTVEVHdnJTWVlZaWF4RXNJYVB1Rm5pUE5EZWVQR0daYm5HcW9xNGh2elhnVzZDUWN2cEpvTnNQMlFEUWlTRnVnNGl4RzhOVG5fMDdBeS1CZ3pSeXpYNDR0eGx4ZTRxSWVWckVLdVp5THV4QQ?oc=5"
-    },
-    {
-      "date": "26 Nov 2026",
-      "category": "General Policy",
-      "title": "MNRE Invites DISCOM Proposals for INR 2 Crore National DERMS Projects Under PM Surya Ghar Scheme - SolarQuarter",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOGVxZnEya29LLXNYSGZ2VVYwYnhObnNZcVRyMGNJQXVtVUd5dEJaVTFvOEtlVUc5cC0yWjB2MkJxcERIdXoxeE5qWXRLS0JjLVBGMU92OGNtVEswNk5RazNOM29DNC1zY3ZxdUVzb2lpX2M3ZGprd3dJckFBek1DYUtVb2tTQi1rSTVMaXJxWlhjMlRqTDVxdE4xeFFlM29zREhWdjNsYUY2aWREeEFOdnFhODlrUWNDb1BsbEJqVy1KeHVGOVUyOGpmUXN5Zw?oc=5"
-    },
-    {
-      "date": "26 Nov 2026",
-      "category": "General Policy",
-      "title": "Waaree Renewable Technologies Says Unit To Receive Reimbursement Of Solar Project Costs Worth 790 Million Rupees - TradingView",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: WAAREE",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "WAAREE"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTnRqSk5ZRWhweU1KTXF6ZWc5Y2NRazlLSmlMdWVySVphX1BsaDBKQkRFUzdfaFRsTnhDMEJnRm5XV0hyV2pEbTFWdFdJNUl1RV82dTFheXk5TC1UN2JMQ1Zva09UYjRKZC0za3VpVVo2LU9SV0lvWk9LZkJhQjlGcTFpYlpQS0pIV21FR0pjTHplaWJvbnFDWU1fNXBSeV9TaS0wVFZMTXNkcU1KZU05LWNyVUNzTXcxYVgwSU5FRE1zeHgzcjl1a3NRWmZXTkVPUGd6OEpnZmRVdmZOTEkyVEtIdktDN3BlSHZMME91ZFdXMkVjSktqT0hyVm41R09MSHFERzJTOHlTR0RFNUFB?oc=5"
-    },
-    {
-      "date": "26 Nov 2026",
-      "category": "General Policy",
-      "title": "SRM Contractors Wins ₹111.16 Crore NHAI Highway Contract - Multibagg AI",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdFA1NjFYcElVQWFQZDV0dFAyWnFQLWFRbG9DdFdNZUZ1YWFHbE54Y1NhT09Xd1N1bllDUTFMZjJZRmYzX2pManJGZWxaYUxIYmRFYUY1MHlhbWpWUHV4dUo4bFNJYUJnRVhpSGhMZTRWOFluQVVOYm5DMmFUbG1XT3B1UGFmMzlDXzBWcElXUjFLZnpPazJWU2ZrMzRGYlV3UzVfX2NmRk9WdnRHbW1n?oc=5"
-    },
-    {
-      "date": "26 Nov 2026",
-      "category": "General Policy",
-      "title": "SRM Contractors Wins Rs 111.16 Crore NHAI Highway Order - Equitypandit",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUnNBNHIzWktpVWdCNXhoa0tVUXQwaGRZY2tFbThYNkVoYVJ4QmcwMG0tTlNVcm1lMDlEX0FEYUdKRU5VY1VNaUhpa0Z4RmNVUHZBN01NVUhjblZHSjdnV3VWU0NnY1ZpSUp6Z1dQY2hfLWdsY1NBZUkwVXVxRzZWUFU2c0hOeVVLNGpFVDlB?oc=5"
-    },
-    {
-      "date": "26 Nov 2026",
-      "category": "General Policy",
-      "title": "SRM Contractors Secures ₹111.16 Crore NHAI Contract For Grade Separators - Sahi",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHZWMEk2emcyeDBCT0c5LVh3MkJlZ201Nm5tc0M4MFotQXdMX180ZW9BMkZjZnp6OUtPSGMtcVNDOUNLemQ4d3RRYjRJdWp4dHFKWmdNUjRFMzFBNFEtRnQ5dVVZRWNfNFcydXl3Ry1SUHFFdWY2elQxZmEyY1VUZWEtMVRPQTNjNG9IYmVqdC1mRlE1Q0FURFN5bmlfZw?oc=5"
-    },
-    {
-      "date": "25 Nov 2026",
-      "category": "General Policy",
-      "title": "MNRE invites discom proposals for DERMS pilots - Renewable Watch",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNmJMdTFsRXE1WmtJTXA3d0V3c1pMMzRob3ZscUFwSkxTdFFRMWZYUFZELUtZR3RPQWZKWVZYSm01cm85M1poT3J0bkxYTlZ3SlM3NUp3WFpiYkpoLVZJWUhSeWdrS2dxa1lXY0w2RExYWnotRjZUZEozUk1QZ2JDamJCOVVROEx3QzVTc25xOA?oc=5"
     }
   ]
 }
