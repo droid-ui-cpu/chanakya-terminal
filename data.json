@@ -640,6 +640,43 @@
   ],
   "signals": [
     {
+      "date": "16 Dec 2026",
+      "category": "Visit / Inauguration",
+      "title": "Union Minister Shri Ashwini Vaishnaw Inaugurates New FM Transmitter Centre in Udupi - www.pib.gov.in",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-stage1",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95dXFxRjhrblVTRzNrc1Jhc3gzQUVUODhpeENQRUhGRmFYRGxOZm51VlhpdWlXMWg1SjhjYXBGY1V5bUFENmc4eE5CVU5JdWZUa1dfQXNhZTRXaEd4am1USm5lZzREVmJR?oc=5"
+    },
+    {
+      "date": "16 Dec 2026",
+      "category": "General Policy",
+      "title": "SEZ Reforms To Curb Imports, Boost Competitiveness: Piyush Goyal - NDTV Profit",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXJOVS1hajVVUkJ4OVp4eHRvTTJDOXBlWDR4ZXA4VW1rOTZqaURZZzdyOWhhU2loOUY4bzllWk5NZVg2VlZWQ245T2xnMWRTbDBaR0IzNTE2c0JfX3pQVUNIUTdUX1RYaEdEZUJydEF3SUtkNlVJdGdhUFBXa0pKYUdoTU1Mb3F6N3IzR1BpSm9XbzZNeFE5YndremxKdmNEeFFIM3BIREpjaUVmckNVZmx5WkwtZ9IBsAFBVV95cUxQTnVvZ1NJSlZwYUVXNm5TUU1EXzlsb0JwSDI5WF9nSVZFMWd5cDdreGNuYlAxcjNTQ280WHdPdk5yczA1SnBTQnBQbk1GeGM0MVVJUHNrcnBGTFpVbmRFbWFqbU1ReUdBbkRrbktXLXlnUGIxSy1ybU1paEg2SG1RTVZLWmoybDdTQTBrSWdxeHhEOVM1RnJaQ0ZlcDJPdnFoTExDak9KWnZTc3dzSkt6Zw?oc=5"
+    },
+    {
+      "date": "16 Dec 2026",
+      "category": "General Policy",
+      "title": "BEL, Siemens, HAL, BHEL, Hitachi, Solar Industries, Cummins: Fresh targets for CG & defence stocks - Business Today",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: BHEL, HAL, BEL",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "BHEL",
+        "HAL",
+        "BEL"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQTBEODZadm9HbXRiaWlRMTlXRlE0SjVVUWlhY251cHAxYm5tb0s2VGNGUXVDUm1UcFMtalFHcVhrekdVbDFkUWNiSVhoV20wQ2NxVTk1YV9vaEhucldiTlJqS1FNbklwQlJmSjdyWlZXQ3NFWmo5dmVxU3o0VTUycDNuSC1EU3JoUkZMYXN4cjhQMXdraHdoLWlTdF81WVJ2LWFMWXkxbnBBSlQ1Q01tNTQ3Q05xSmpIMTV1eUROOC04cFRiN25qcnpnWEl3M0hzTEFiLXB4bzdSeVllRWRQSFhVOFVHei0yOGZmQ2xmbGk3RUhhMjVmUUJn0gH_AUFVX3lxTE9XRnVfSEh3cU5ZNmZfRFJGWXFYZjM2bkhhXy01cXdQeDg3Wk83QWZmXzBqQlVNbmJuT0JyQ0cwX2h4c1k1YUhMSVc0QkRpNW1nU0hKTzZnYlloelhGWjVJYjNsdlRaQlh6TkVwM29IQi14VUZUZVlIelAwVU4tcmN4MTdIQzM2VDNpMk9iUzR3WjhvVTFxSFVEVF9Ec0dRXy0tLWY3YTRBZjJxZEY2dXZwYW9udjNJaFdBUThHOTQxajNWWm8yYTFMeWhvOU5vQzlPWjBPenh5c3JPNERVZXV2SFZQckFPSmNJX2cxNE9RR0ZTMUc0VHFfME5HUDhpdw?oc=5"
+    },
+    {
       "date": "15 Dec 2026",
       "category": "PLI Allocation",
       "title": "PLI 2.0 Buzz Lifts Dixon Technologies Ltd Shares - Kotak Neo",
@@ -1794,42 +1831,6 @@
       "badge": "badge-cyan",
       "dynamic_tickers": [],
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdkh1bkdvUkUwc0hMeF9pWDFVdVJnR3FjY2dVYWttY25KN2lka3owU2t3T3FacXJhMHhlQWJwV3FxTFJiNkRTZkI5Y3R4a0xMY0tBREhUdDFJSzBJQmFIZ2dtT1B6MEhMTU14cUF6eTJWcXBkWGdEUExHWklnWmtLdUEzZmhCTC1mZjlGcmRkOW9uVWVIWGVpaHpPa1pxZEhvN3c3dnY5WHVPS1o5ZjNV0gG8AUFVX3lxTFBMV0g4R3hoX1JScU5Xd1RtYWw5TUFnZVNKbWhfeTA1YkYzRlpwd2NxOWJfdWZ4UHloaHdqRjd2U2xtQVNZQ1JSWmxkNV9IbWIyZzFUaFJpNS1sbmNWbExERjFwdm5IOEtsdlQwdERGV2EtUGE0dHRQYURJOVVHc1R4VDA4WE5qMmYyQXlIT2dtM2NYR0YxZ0pzZHhVbEsyM0ZiQ0ZXMnhZejg3bTh1VWlaTG5kTWVycVBtRWwt?oc=5"
-    },
-    {
-      "date": "27 Nov 2026",
-      "category": "General Policy",
-      "title": "India-US trade deal close to culmination: Piyush Goyal - Moneycontrol.com",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkp4MzJfMTJOR05hTTRaaVFzSkhDeGtmVVQ0VmhCdV9NOUM1Tl9tbDQ4bjdieU9fM25TRlJnTENnbzlHMlh0d2dRUUpCdmZsUzNuLV95bEU0N29SY0JKZVBnYXNUTWQ1V1NFdHRpeFZmOVY5RHR0UXlDNWpHLWMtX2dOWUtxZEJOYjM3Wk1xb2REWFlFMm0wWnB4c3I0WmtmeTR0RnBJVmJxWTRTb21n0gG0AUFVX3lxTE5ad3FNUmpQMXB6YzBEYTNjWU1yRHlPVGNXb3ZhdGtYdU1GNzZLYjM3VjdBdGVzQ3RsUVBtNG00Q0lnVmJTWUFtZ0JEZ2dVeW43ZmdlVFhWOFhHZUFpX21wRm9rM0RnN25HcS02Z2xwM1FUREY1ajRlaXZ4WVVFekNUemNSOTZmdnhCdnFJYmIxV2RESmlkdUVKc3hvXzJMYlZma2NvRXBvUlIzTUNiMmJHRGV6cw?oc=5"
-    },
-    {
-      "date": "27 Nov 2026",
-      "category": "General Policy",
-      "title": "Why Defence Stocks are Up Today: ₹3.7 Lakh Crore Project Pipeline Puts BEL, Solar Industries and HAL in Focus - Kotak Neo",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: HAL, BEL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "HAL",
-        "BEL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vNGZrT3B5X1JYYi1OcnI2NWJwaWMzNy1Zc3FZdHZrZUlKOTBrUFJRbU1QWjVheUFmLS1nTmp1VkRwb2I5OXo1WWd4QnVtOURKaGxGNTJlXzB3V0RLOTYxaDd3ZlVTVFNKeV9jbko0UEtxRngwQlMxZA?oc=5"
-    },
-    {
-      "date": "27 Nov 2026",
-      "category": "General Policy",
-      "title": "Ashoka Buildcon Gains 7% on Rs. 42 bn NHAI, Metro Projects - Construction World",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRGlIc1dhaTUyRGNEWWpoR0VYWGNrQ1YwTkNya01ybUZkNWEyTWpGXzFfay15TlloM20xM2k5cHN0NkRzaGxick9hV05iRFA0TUlVbUZyYUQyV2dMOV9HQlhtcFBsMG8xOGhHVFF6NEdxWG1vLW94d0gtNHpqLW9VVzNhc2FkdjJHV2VVaE5yNXlBM0FoYUJFSXJmY2VGOXY3cXRqMVR0aUx2N2xaaHhSZHhRSVgwTmlaaDJtcjRYQnhDeHZWQ0d4LTg4LXFMM3NrR0ZDUTdVSXVjOFBZZFdBYm5LMDNRcWRaam5HUDNqVko2UQ?oc=5"
     }
   ]
 }
