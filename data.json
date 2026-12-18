@@ -640,6 +640,139 @@
   ],
   "signals": [
     {
+      "date": "18 Dec 2026",
+      "category": "PLI Allocation",
+      "title": "Premier Energies, Waaree Energies shares plunge up to 10% as PM Surya Ghar portal halts new applications - ET EnergyWorld",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: HAL, PREMIERENE, WAAREE",
+      "stage": "STAGE 3",
+      "badge": "badge-stage3",
+      "dynamic_tickers": [
+        "HAL",
+        "PREMIERENE",
+        "WAAREE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQazloRklpZGhFTzQzRFdJYVBaMXdPTDV3ek5zLWJBTng2eklZanpobUEwLTdtMWFlSFFTZm1ubU5OMldxczBzYmxQQU01bzhiWG9sak1xVGNYdDRzQm9WTGtNcExzU0Z4bmtpbGVBbGtRUDhGdzE0RG1EOXVPT1N6eTdDNTlKYXNRbW5xcWdub1BBVERZUG1hTF9kTEtOU1VKWWxqd1RXdUVKaE04TG1UNnNYdUl2dW5hSVdtZGRrZlZ3WnNfSFJKQXZxODgwbGNPT3FFaDJnMFI1U3FmR19YTUhRaVBUbWIwWWtPa2J0SHVfN3g5RnI5bi1zNlp5b29a0gGGAkFVX3lxTE1RaTNvdUlFX1J6RHZXSGFTelJNZ0VxaTN0bWQxWHR3SDlyQW5qcHhQMEppOFNwc1A2WE56cnExaHJYWm9WMlpLcUZpa0xYWnBaMnVLc19hazBKVTdqZEZBWEhIb0hzOVJjY2pLLWJnMXVPbjZEU01sbUdoaXFacEtHQW1wOEczMTczLWF1cVJXdGx6Qlk0Z1lzeGladDAtQm84QWpvdElhT1B1dHl0N01OT1RzdUppS1VFdnNCSTB4OXlZRmx5OTRUVnRzXzBrWDk0RldvblJld0IyajJqVjJoN3UyQS1fcEhaWk4ybTMtOVk4SC1HOE9Hak9nNy1udDRUMlluZUE?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "ALMM Inclusion",
+      "title": "MNRE releases draft ALMM order for solar inverters - Renewable Watch",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 4",
+      "badge": "badge-stage4",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX0NJTEM4UDJ3ZHF2X3J0Y2d6VlIydWxYdkFQcXQyX3FCeEhLU2lMU1VzZlExQjNvMGlvN08wdWlkbVQxclBOaFdQaTdaMnc0V0tqQWlRVlkwNkxaQjltR2xtZ1Q0ZWtzYkhNODdRNFJLN2RmUEg0ckFrdV9oQU5BWWFhWkRxMTdpMzlFM1RHVnc5MjdN?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "ALMM Inclusion",
+      "title": "MNRE Proposes ALMM Mandate for Solar Inverters - Mercomindia.com",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 4",
+      "badge": "badge-stage4",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LbDlZYVJ5MTlHMDVpYWlISkE3bU9TZWN3MU93a21QRVp6TEd2b0Q4Zms0blMwbDhTY1VVMzZROFp5MlBrMFkzZGNWSDlYUUpoMjd0TEZzX3VBOHhoVTBPWDVibTJZQVlFRlA0RWtoQzRQRkJsUnZabDdKT1J5TVE?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "BIS Standard",
+      "title": "MNRE Directs Agencies to Enforce BIS Certification for Solar DC Cables in Junction Boxes - Energetica India Magazine",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 2",
+      "badge": "badge-stage2",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVVd3dGJWSS0yeV8xaEJFN2FqZXRldDl2QlB6ZVM2dENlbEJtU2k3TExQQmFsY044LUxXQmNiTGhLY2lXSUVwbjI1WFF1dktlZHBPYUxvdHNOejVPSFlxdl8yMDBuSnVuUGJadGhsSFN4NWVTbTBVX1o1ZXA3ZG5wZXpPZEdNMmV2QnRMQlRvcFBZOHpnWTBZWmpSSk9xcENiZFc1Mm04ZmF6VllneE81ZG1tUW9uLUNUNjlsN0FiMA?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "General Policy",
+      "title": "$500 billion imports ‘intention’ under US deal ‘not legally binding’: Piyush Goyal - The Indian Express",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd3d3YWZ0TU9hNXltMk40VFFCckhGUU4wem9UMFp5emdVR2tESG5ObXJ2NEVvZ0xSS0Rfdk1BNWZmX0pSNzZMcTU0WjNpMXl4ZWZRaXhIMEd3d2t4ZmhveGZlY1V1WmI0YUo3TE15T0pyTmpkTnN1NjBOcDZyS2o3OWhLcEV6ZmZQbnpJS2ltamJJVTVXYUVlekdHOVpDWU8wYk5jNUw4QVVwM1VlTlNDeEJiN3FDdGFkcU1Uc0hfOUpQZjhiRW5SVHVZVlN6Yk10clJhUEV2a9IB3gFBVV95cUxNRTNCYlZtQ3l4THVzWFg1QUpZWW1QM2V5aGdQLTkycFhaY3BrbHFjM3UzQVRGOHpsdnpxdlZZUEdiYjlHMUxKbWhGbjFETE9BN2NoNVVfNjkzRUVlYlBqOEVTMTJKdmVsdWtqUi15bDFGRTA1Q19WbnIwUmJIOFZ0LXRTZGdpQ0UycGEtM2NrR0FBbXJKakc0ODBDR2RQNVRjSDgzMGYtSmF4T0FLQjR6V2ZWMEhGRV93bXFLblNjZzZCQXBYQnZhZFhYbC1YV2w4SzZ3UlNxamJXOWJFcGc?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "General Policy",
+      "title": "\"Bulldozer ne mafia ki akad todi hai...\": Rajnath Singh hails law-and-order shift in UP under CM Yogi - ANI News",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbzVOT2lnWVVwaWpNUUQtck1idktCNkFLekl2VGJlVDNicjhuNWlGQW9ndmUteDE5MVdKYzVLa19xdGQ1czdpU3g1eDVzSnoxWTRuYjhLd2xoMW5MVWxDYzNrM2w4dXF2dmlyNU1zTGlFc2hTVGhZSC0zVXhuaUs4eW5pM0VtN1AzNFhZNWp3WGtrTlQzTUo4UmgxRGl1ZWdhNGtyLUNfSXFQOUNwYlRZSE90ZVRPWHZFMGZYWEp6anhMOTA2T2IwY0tkU0JVQklrYk9LZ2hscUJ2eUhXT0dsRGk1aDN6RU92dzFJa3pGMzgxQQ?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "General Policy",
+      "title": "HAL management to attend PhillipCapital investor meet in Mumbai - scanx.trade",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "HAL"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVy0wTzJUOTJOZHpObDdLTEJNWHdYOHNac2ZQb3FnQVIzWVhUS3RVREZuLUE3VjBucG15TXZJUl9OVV9iVHhPQlZhNGxLbndLVlFoRUs0VGVLcDJrOUZqbllYOHJqdFNpalctUWVlSDNXRmstSm5yeVVqbE1Bc1lCU3NwYmhrZHFiVk9QMDZtczFHMlVCNy1NVEZJZ2E4YkJJMFFlSGhfWTlHSElONGJ0RUtpeTQ?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "General Policy",
+      "title": "NHAI Scraps Reliance Infra's NH-2 Six-Laning Contract In Jharkhand After Over Five Years - Swarajya",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: RELIANCE",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "RELIANCE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGl3UVJXQVhJdXQ0ZjFwTEQ2YXlZMENRTm93RERXMnVEMEJKNkI2TF9kbU85NHhRVV9xTG51ZUYwcDE5WGh4cWJ0VmNNbEgtTXJmMHdFTVFobk1zOWZFVTdPZmFfUDFoa2cxQklmdXl3bzVxRGVFUXp0TFp3dnRTRlF3WVd5eEl1dGw1TGpvMWhjWkdqeGhBUWpQbF9DNi02M2VFUXVmU0syd3hRSk11cWZWV2lLRnRmejMtMzhuQdIBzwFBVV95cUxPYzJndzNUM1dVaXRtZ0VuSU54Y1hIZjdSbUFvenc2N2xod21ZTko0UGdETENudGF1WkJUV3dEMHN0S3Racm1WTkdxbXNMbkhYQzgzcGVfc3FvNEQ2WmRpM2JLT1lFOF9SelFCTGdOZHVoN1JrVFFBVkJiYVRXM0w3MnRhWE11VkYtcnZwSmMxQmlNTFp4NUdaV0FyUFplcHVMREI0REJKa1l4ZHNnRHB2aDNPQTRqRFFPUDVPRTdJdTB3NUtFWm4zUlpXZzdfOEE?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "General Policy",
+      "title": "NHAI Terminates Reliance Infra Contract for Jharkhand Highway - Rediff Money",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: RELIANCE",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "RELIANCE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSHM2X0QxLUhRcnJIel96V2pfdnlLRDYyMjNGNFpDaF95OWt3WDNJNThVcngza05mcXJJckhXak5LNmhLMWJjVXZ6bVMwbnJ2ZGxVQUtBWnZnempBZHhzN2QxNVdfTGd2Y2VPSTFtYkxjbnVwZURWOGlUQ0tBR01rOHJTaWFTMkFNRXYwY2lDOVY2bDJYVldYZ3ZvVE5aNFhQTVdxZXR1eXRRVnBEUjdOZWxIONIBuAFBVV95cUxNSTdxTHVrUEtmVFdkU1FrUG9iNEFKY3FpM3RIY1FwVnNreDUybjREUDJpYWNubHJZQkN4ZDBzZ1NDYTdORVRhT3pUTUZOZ00tWkxyR2N3RENzZmpiRTd0X1VrMlprVlB5dnBTTnVDdWhaRGpCTjl1Q0N3TWZhSGpEMENoZGZlNUFXN3NtNzViLWJxcUxwNEUyb2tFUDVzMjFuRmpGZEtQTFNMRWlRVklKa1ljZEZZWm1O?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "General Policy",
+      "title": "RIIT links nine NHAI road assets to FPO funding completion - Multibagg AI",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN2hRdTBGQXFBTU84ZW9ZV29yc2VScVlCUW02Ym9FN0MwQ2FVSEwwdl80QkRsSndPOHpDUl9wR2ZtLUwyR3Y4SXNGWEF6aUF0N2RoY0NYdF9Tb01LZmtuSE5zMDJrSHFYdU1BeERKZGk0bVZjN1ZPSGFtUDY3c1RxWE81RktRUnFnVXhUMzBnM2YyZ3VkTGVsUS1EWQ?oc=5"
+    },
+    {
+      "date": "18 Dec 2026",
+      "category": "General Policy",
+      "title": "NHAI terminates highway deal with Reliance Infra - The Financial Express",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: RELIANCE",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "RELIANCE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZlBpNVZkckhKeUlwell2c2NrdWdWdGRFWEVSWlQxTDh0ZDhIeExKWXA1M2NJNVFVbW83b19WUVREMkpWamVTU2ZlbngwYzYxUG9MdnZSQWhSbDFhZ281bHpYbU54alpSdGpaay12elhjTXczemF5TEs4WjJYUDI0QTFqRmctczJYREpHVC1DTEUtaXpqSGZrc0g5QllROUlvSHdIMDBvT0FLdHUtRi01MmJIcjTSAbsBQVVfeXFMTXBKU2N5cEhRTklGS19JdnI5SVlOSkZtRy1QUFZfdFFUcFRlWjctQ1B5VHNFaVVxbXZ2WmlHRVVEcGZSWjdhSGVfUkxfSGI1UF9LVEVlUXZIMldCbGNuak5NNU9INldaRmdCTGhNQThLdGhaUDRxLUhJNjh5c3RrYnI2eEJhQmJVdVpUWjJIYzBYU204Mkd5LUw5Q3ZyWWEyMnQyNVhQbG9kVVRtbHRqaV9iMnZOMHJzM2lWTQ?oc=5"
+    },
+    {
       "date": "17 Dec 2026",
       "category": "General Policy",
       "title": "Dixon, Syrma SGS, Avalon Tech shares: Why Emkay retains 'Buy' after Chennai plant visits - Business Today",
@@ -1689,144 +1822,6 @@
       "badge": "badge-cyan",
       "dynamic_tickers": [],
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoODV1Z2xzS3ZpTVNjOXZVeXE4OUpWeHBLUF9ZaUs1Q2JnQTViYUVaaEpTdnUyUFZwX2ZYZUxBV3ItQ0Q1OXo2aVdJdmtxdzZDQnlxQ2tUbm1qWWswYVU4S0E0VFFtT28wcUlVbk1KZ1RRV2UzQ184?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "Waaree Renewable Technologies Gains 13% on 120 MWp Solar Order - Construction World",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: WAAREE",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "WAAREE"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSWZaWURKelpKWFp4SGloVXNEV2pDX3VfTVVlUDRfbGJ1d1BWU2VlU1ZCc1VuWEFWT2RKeldwR1hCa08wWXZwdk52dTQ1SFVCc2Exd2FMQWpWcTJEVW9PSnRvUFI2MTc0SXRRbnZYdk94cm5yZHI4bzZsU0tKVnBIY2VqQUZTc3BxX3FJc0RfZXM2cG15QVdPbnlDTDBMdExQZ1V1ZTdDWDJRXzVZRjlQRWFXMFd3OVBEbTVyQWxRRDBBUElxY1NENUZCZW9MOHN6aUtaNkU3dFViOS1NTVhERTZBZzU?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "Waaree Renewable Technologies shares surge 13% after 120 MWp solar project win - Moneycontrol.com",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: WAAREE",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "WAAREE"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa1QwQWFwYUVuVmFwWjNTb0ZjMUFreUg2Y3NCMUZzV2h6WVdNcTBqcVE4R3FIMEVucTZGRFgweDloMlM4cFhVUWs2YkpKTEU2a2VVb3NYOWNmU1dUM3dNam83dFp0N0hXTWhjdm1aTmdadk02aWxnbUtrZnl0aXoxc01VRm9LYjVPQ1Y4Nk1XMnFWbnMwLUgyVE02czRDajdxT0J5VVZvcm1RWEFSa2dNNFlSMjNpR2JJWnJqSFI2dlhvYmwwU1dFRmktZGRvUDc3LXpnS1UtMVdCdw?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "Why Are Defence Stocks Rising Today? HAL, BEML and Dynamatic Technologies Hit 52-Week Highs Amid Rally - Kotak Neo",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "HAL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vNGZrT3B5X1JYYi1OcnI2NWJwaWMzNy1Zc3FZdHZrZUlKOTBrUFJRbU1QWjVheUFmLS1nTmp1VkRwb2I5OXo1WWd4QnVtOURKaGxGNTJlXzB3V0RLOTYxaDd3ZlVTVFNKeV9jbko0UEtxRngwQlMxZA?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "Defence index surges 5% in two days; HAL, Dynamatic Tech hit 52-week highs - Business Standard",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "HAL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeVBLRDd3R19aM1JfZjBiblJfSDI1VklKOW94WHJTYVI4NEZoeDBTNWxfM0NvX0ZJQlpjN2xqQWJwUl9jUnZyVXU5TmJYNWZ6a3ZOcU9DT3E4ZG12bkFIV3RYZEY4NWV3QnhiaEVKZGY1WEhZSmhjcHJTeWhXWUxoMlRkZ0lKRXZ4czBWQzFxREZ0SXFMWkxMS3NJZkJ6cl9vNDMwZ0c1LXpYWGF3NkVtUkE4cm9rS1dKb3ZSMHhTZXlhRTlwVWU0enBQOUppQkVzSmZ0U9IB2gFBVV95cUxPWkxiUXlZbXgzeU42LWNXXzNUWVNoenpIeWlLWE9TSFhYTnh3MGFQVHFTZnpVUm9DVERueF9hTW16d09Uc1FGeEU2SFVDSUotdy1NdnVqTmZIaGNsb05rNHJVRkdUX0NLLUV0bDJtRE4zc0VJd0E2a3lUM29ycENtMTdCNC1MY0tTOGxRNkpyQTVJUTNfS3I3aVBuUlY3b2ZlTTNMUmFodmpFVThfM3RyeUl6MmZiS2RnTzZOdzBpVDM0RUtUZ2RaRDhBci1fYjh2bXREVHcwamc5dw?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "Defence Stocks Rally: HAL, BDL, Paras Defence, Astra Microwave Shares Surge Up to 7%; What Is Driving the Gains? - India Infoline",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "HAL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVngxbUl2dGNZRUxQdkoyVG0tWHJqRUNoM2RDeDlVUGdsTEtpaEsta3JrLXFKLVhIRDVVY0ZNVVBNZXcwclpjV3d5R2FqM2NGdXRjMF9kclNYX205RkI3b21PUVpXX2YyNnNOR2w5aDhia0RfZzZPSjZUekRidlB4Y3dVTXM3Ym80NWN2Z05XQ0lWQkEwTHh2b1VseVhONk10eERBSXlDOThaU2sxVHp2Q1dKYXplbUxaWnh5R2M2SjhkM193WW0xSzlKUXAtelUxLVFGWlYtcnpRaF9QcFgyRFJqeDI?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "India's ₹3.7 Lakh Crore Defence Order Pipeline: Why Analysts Are Watching HAL, BEL and Solar Industries - Envanter Medya",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: HAL, BEL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "HAL",
-        "BEL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmdYQkl0Q0hOemh0ay1zbWFwTmVMSjcxOWV4QU1oS2tuREUwb2oyeHM0clVZaHVXLVR5M2lSQTNZZ3hqVkJsZEZVU0loVGg3bWNVdjRXYzhoeDZSeWhLUHJtTDhXOVFYUVRmSjRCSmxWazFCTDBRaHBkZmowcEptc09rTk9HaGY3VVo0TDhHUQ?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "Supreme Court rejects NHAI challenge to Tata Projects' Rs 940.68-crore highway contract termination reversal - Moneycontrol.com",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "HAL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWkhkazBVOUZFMUNISFpyWTN1NE96REdQbEdYTFZTdGRFblRwV0R6cmpIb0VKOXBMM2FkU0JlM08xcHFOVVNaWklDMmtKN2dzOWpMVG1JS1dqenlELXpZU2N0a2gwNzNJNWk4MXBjTElXeXpYeFd5RkFicDB6c0k4RDd6MWJxRW1VdWhsSGo3YkNSa18ydlZYMGRQZDhHQ1EzWS1UdUl5MF9xV0x2UXgxejd5b3VmWUtEckRrMG1GRlNFR0RHVjBlT2pNV242dzZ6SUxHdEhKb1VxV3ZEaEg4QjhsbkoxTEhpY1hFZi1vczdWOG00Mi1j?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "Quote 30% below project cost for L1? No guarantee of NH contract as NHAI tightens norms - The Times of India",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: BEL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "BEL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMmE0cHNYTDIzUnFldW9rWFdqU09sNVlIbzV3N25iZ21IVkcyQ3F0dGE0cmNaaUlvU25KX2tGdFI2UUxEaXpfcU1FZmx2NVZmOVVKakxqdUxudENBT2dUMk5LWlRjSkVlcWFSWUdyS3RQcnRQUjJXMk1BRURGMU9MQVRaaGF5MDBKUUJDOTZVT3VUMzVwYVVwV3d0dktnUVpXZVZZN0liR2Vidmg5ckhjS1U1V1lBZ3cySW9xNWJ3MEZrYkJFaTZ6aEhCaVVvZjZSa3piQkZvdU82WVdSbnF0c3NBcUpDbVMz0gHuAUFVX3lxTE52NEtUTG1qbkRYejgtTWJnNEJqWThSNzRtbU5yX2lzU3dBSXU4TTVwaU9Fd2dzQmxuSHh1NHFJSjRyVHpMaTlMX3FGSjVhWlFhd2lpQ3RURFJydkJqWEtmZHlRUjNITGRmcXR6UWZIRVRRMkM3RDVORVJRLVYwZGxDa2ZaazhxSFRyWW5MSTJ2UlhkaDV0MnNVWXRyRktFWDFQb1A2QmlCaE04b0pPVzRxRWZFQThIQUM5d3BXYUJMOXdFdFVpZW9LZWQxVTlFbWlXSGJRVjRoVjJIczk0NWJmbEhqQmdBTHNvZTJYWVE?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "Supreme Court Upholds Order Quashing NHAI's Termination Of Tata Projects' ₹940 Crore Contract - LiveLawBiz",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPS1ZaaXYwYTVsandrbVFyM19md0pBbXNRZ09XcllqYzROM3RkeVRoeVlmMnRJWkhvSHJLWThQbFpQa3kwbVYwVklpSG13SzRIaHZGYjA4YjZudl81V1VJemVPbHlFSnBxVlhienNfajBkMlNSa0ZyRFh0SDQzZUVLZVNoaUhEUXdyNmFCUWlnM1NvY0dVTzJzbUYzbTgyNi1JOGRMS2RFc1NLZnNGUVBYSjN4ZUNKUF9RWW1ubmNnZ2tBckNKNFpxMkNjb0lLNVd0Nk9ZNE9rWUVIa05xM2FhVjlOU0lleExJYjdIcVRDZUJFNzlUZ0JVbGd3S3Etalgt0gGGAkFVX3lxTE81dHR6VGxwMzUySGtpYkJfTEhxTm9BdXZvTHI5OTJ6TXQ3Q3hYRXYwcVFmUl96Z1RsR0FSR0xaZjc5OHlMODBwMG52S2NCXzNUQ2hnUWtxTUp1bEs3TGh5NWttYVRkV0tDcTJJWHFoaGhFUUxJNlVkMDc0UnB0NU9yZUV4N2NiMHNFdzMyaG5GRTZ6UXVhNjhzaG5VU1VKY1hkdjhRcHozWVRtZTFxMDhGTkxTeUtwb2xoazdIOFlXelQ5RW4weThFMkFsSnV1QlcxeVRMM0xHNUNDNDgxUTB2S1RmeEpSMEpJbVNHcXFXN1Z6ZTA0OUlHZEM3OFBxNjNIT3VaSFE?oc=5"
-    },
-    {
-      "date": "30 Nov 2026",
-      "category": "General Policy",
-      "title": "Supreme Court upholds Tata Projects in NHAI’s Rs 940-crore highway contract row - FlipItMoney",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc0tjWE1Hdmp0b21lc1E5MVJHTzk1QU5jUU9BTjBnRXJTMnJjSHJQSG9CRjI3X0hCQ1N0LXZ5aFU3OWFnajVFdG8weXNJSTJGcmV1ck10UzNiSnB6Yl9Xdy1UVGh2dUpTNGVXNHBDUFhsNW1RMGhxaVNVdU1GQmhRLXhpQ1B3OXUtRW9fTkxreU1TU3dQQ29FUnRSbFZCUlVncG5BRk42OE0?oc=5"
-    },
-    {
-      "date": "27 Nov 2026",
-      "category": "Visit / Inauguration",
-      "title": "Ashwini Vaishnaw inaugurates ‘WAVES Creators’ Corner’ at India AI Impact Summit 2026; 51 startups showcase AI innovations | DD News - DD News",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-stage1",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM09lV1VDdWVuUndxdzctZlBEVHlBd1VZYnJRUEV2Nzl2STRZYzdVcDdHS2JzMHZMNDdGNHlLQ3NrNXM3UWxRd0NOVzAwdVN1NS1MRmRTUlFyZFpkb1JmZDU2enRVOThqREJiVHlYVmd2Yk8xNEgzelJUbC1YZkRtbFJuMEoxTDRFcmhVZkVfNGM5a1pjemEyQUFjdE5FYjFRZFVxNHRrUWhEN3pFQ19qNFJudWJvQ1ZURklKS0VsQkUtZF9jd2ZIbjRFTkhPZkliVFVaeE9mYmt4N3M?oc=5"
     }
   ]
 }
