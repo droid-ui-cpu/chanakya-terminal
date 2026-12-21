@@ -640,6 +640,178 @@
   ],
   "signals": [
     {
+      "date": "21 Dec 2026",
+      "category": "BIS Standard",
+      "title": "MeitY Revises CRS FAQs: New BIS Certification Guidance for India - MPR India Certification",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 2",
+      "badge": "badge-stage2",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGFFUzlvSzJmMVp6aUR6SE1MRm9qNElGNUJQUjgxYWh6ZGZaRkd0aklaTXZ1bEl5dkNIdmpvWTY1ZDJwMzdaQzRyaTdEZGVjOUFIaXZsVWZ4cnJuRWo5UTU1SVhad19LcjRESDJ1djdRX29PNGZLbWFoV2dqVWlZT0dRb3lXUmc5MGFlNXdvc0JOaC1hZWdldmVoWExvNDJxdDZDdmlXRVU?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "Government Notifies ₹62,500 Cr Mobile Phone Manufacturing Scheme to Boost Global Competitiveness and Deepen Domestic Value Addition - Press Information Bureau",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ob2JjMURBR2xUNkZQbFZ4V1JheUJIcXVtYVRsUkFqcTBmQWd4TmFlMW5GUV9HTGVRYVFzZzdkUE9mZGFsY2Z6ME1GOTdfYWliaWlzbFFMNDZuZWEySUtFVWhhcWJ2OGZpa3FXdDR3VG04aGxtODRzTWVRMA?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "ALMM Inclusion",
+      "title": "MNRE raises ALMM efficiency thresholds for solar modules - Renewable Watch",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 4",
+      "badge": "badge-stage4",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2ttdTlZZ0NYZWdyRmFyN0JVQ2k0Q1FkTHk1UUZRdzhjRzhNYkdjWnRETTl3Q3RkbVFxRkE5djNNYm5OeDZPQVI3WVBlSzUyZDJUTTZ6NHRCWUhGR1N5bDhpTUsyUjh1WEdZU0EzM0NhdXVBXzdTVUg5V1k3ZU5MOHdWNEVBTFVyNk9RNUZnUjl2am9IWHZpNWQ4c2w?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "Waaree Renewable Technologies Q1FY27 PAT rises 37.7%, expands into T&D - scanx.trade",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: WAAREE",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "WAAREE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ1I4YVRGa2RIUlNYeTJHVU90V2FzMDhHYVlXTi04aEptbjVNbXZvREQ4MW84SzFHZlR0QnBIRHlUVUZwM255TFhodWZTSV9ubVJXeFhSMUpFZDlGZ1RGSnhFbTZNZFR5aE5OUTlwVUE3ZHBuaUExZlhjb3dNUFpZbzJTemtfSjZCbjJwbDNXcE9yTWs2Y1liSHRCZVE3MEo5WDNpdjg4R1l6eGZwNkN1LWNpZkhmR1RaV2lEOHpHa1E?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "Waaree Renewable Shares Rally After Securing 120 MWp Solar Project With EPC and Module Supply - Kotak Neo",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: WAAREE",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "WAAREE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDZOZExMUkhXc1R4SEU5Rzc5RTVCOXdVUDZ6WlBUNndGVUtKTy1ERFdtRlhJMENDa3EzYXhWX0tDZGFWSFNWRmo4anFPbW82bnE5M1dxVmpIeVpWMXlBT3VMNEJTR1NVSTRoa2RlNk9WMjZtc1lXVGhEX1dwZHJqNWltSzJranZ0MjQ4Y1d5ZXpxZjlFZDVZN0hROVBiOE9EZVM1aVY4eVhwNkNuSUFBMG41cGt5eW1mbnNXN0dWTXprUld5ZmhCclV5NWREUW8?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "'No duty concessions given on dairy, GM food, maize': Piyush Goyal refutes Rahul Gandhi's claims on agricultural imports | India News - Hindustan Times",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOE1wWkhlSlFmYVVJbnJXTFBfNkhQZUNpaklUTmhLbE5yckgxZHFUVTZna2Y2WnJ4OEUxZDBFcldMS09lMmdhNmxOYi1vTzh6NU1ZU191a0Jsczd4VU81Rl9QVkxwaFp4bF96a0pPQWJQdXVtUjQzOFV0M2Z2alE2UWVMcjFQYXloelRSZU12YU1IU09CMzRSYkp4bVU4ejg2N19Ka3NhX0pUbWtyN1lsakd6RHVETjVXV28tNUNRMTQ2bW83blRfSXJyZkh0WWZkNk1iU2hheVdpNkI4RzljdEc1TmY1NFhNRk43a1poUzBZZnl3MW1QMVdNOWZFR1AxQm4wV1R6SknSAY4CQVVfeXFMTmt3M0FIOGNZMDZtZUFzTjkyTWExN0Q5VURwb21CLWxkbGVqV2UtSTBIaGVrMGt0WXY3QUFMczZEcWxsLU5uRUYyaDBySXBFX0t1bFRvbWlQQUpBTzNvR3VVLU82TVR4TjIxaUlnTXdRRC1YbGZpSHJ6cWF2czVKdlNCemNiWEQzQW91V21iMVZzRjZCMnBvMkNCVlRNUHlpX1VwbXZQWWlMNUk5T29jWndCQ2x6ejF2MUxfcG9nSG9VWDdnZWNGUGZkRE05R25tazFaT2gyRnlFSHltTzAwV3lsVHZLWHVYSzlKUXNDaERheGFEZmJ1aGd0cHBPNG8tdjJjSWw5Zm5vSFVIbWpn?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "PTC Industries bags HAL order to supply aerospace-grade titanium alloy bars and billets - ET Manufacturing",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "HAL"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbURaSnpubHRINXlNTEo1ZU05dFJFaXk5Wjh3REJETF9rQnNvZ1o1ZEpEMmkyWFJ3cnR6a3F1dVJzZUFBU3ZnZDZoWDZQdzdLWFVkU1lMbWRraWxuNFJGTUhlSTltRVQyYzNyZGwyYm54Vmx0V0hVWDFVZlJBMmFLLUNLZ2wxdkpCNlZfVTY0d1dLRlVBYW5IOHQ0LUEtc2lQQ0NJQXJKVnk4RjNaNnNscWxKRFNocU41NHYzVk9OQUJidkYtOVFSRXNXeUtVX3g5ZEd2Uzcyd2l4bVdIMXR1YmM0ZHdJbjJmUGhlUmh4MVhPTjQ1ZWtLZ0xpcWFCaFdw0gGGAkFVX3lxTE1Wb1dKRXAyamtEV2w5WHY5Uk1LdGJlTE9PS3YyTGZvQjRCdHozUUhoQzFOUVhPV29PUDRJMUpITHc5NWY3amNQRFEyTUFHR2N5VUtEeHZDWEVvWnFNWWwtZmVVREtWd3NNMjN5eTU5ZlI5NFBLZU1STTdkMkN4SDFwNmkzakt5cTZ0NVdVTWZyYUdKTUZ4dDlGb1ZLVEl6aVNtckNPVUJfQWxkSmM0bEFEemI1aVJRbVAxX01STFJzdFFPRDFpYl8yUmpwNnBMTF80d1hBeWp4ZGVUekloT3ZZV3I3MjFZZXVOSGVNWm8xVkIxME1WSkZGamtfQlVTUU5XZXVSSlE?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "HAL Share Price Jumps 7% as IAF Clears Tejas Mk1A for Induction, Removing a Key Delivery Hurdle for HAL - Kotak Neo",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "HAL"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ0JjYWI5R2NwWnR6UkdmcWdQNTZrMmVGQzM3RWx4NlhBeTFodzhGYnp5TFRlTjVNRW1YMmlWZUJCRGFSWHNkamtMODJQZDhFNU53djNnVGVYZ2dkV1E1bDdPUjZPbTJRRVZiZXlzbmUzc0hQSnVwTVEwd210ZWdzVTFDZi1LTjhETU1nNEdRbklOZHYzUXdzTUJCOEZKVWxWSW5Bd0lCZFRBV2hEcmlINWhBY3lLQnVhUThZQ1dXNEd2d29mcUpWY2s0UklUcXU2NW1nRFp3?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "HAL stock outlook: Brokerages raise target prices as Tejas Mk1A induction nears, eye strong order pipeline - Moneycontrol.com",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "HAL"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTGF4SUxUZkZLbHFmQkt2d0Qza0dEdHRMRW9keHZaSzI3MjlMVkktWnhBd0dtOXlqem9KeVFBdlJXOVJ4aHV0LWZlekdTbjF4RnFKay1mTnZwZlZzVUZ4SW45Nm9GT3A1T0p5YnVXb2lwS0w0Ml9qdnU1QVMyRTlEc09FOVBHX2RJZFNZM0FaZFhjVXhLUUZWRkNsUkd4a3k1M0lueUtGS2cwZ2lERjl5ZG5SY3NFQ3VPbmhZcU5KTGZZQU1zVXFuazhvb1lsakxqTFA4a3I1eTZyaEYwTXd3SVVwVHVjam1xVUhFUzNzTWZDdGhWbWM3TTFWTURCUdIBgwJBVV95cUxOdEdPOXBuX1F0dW5jTUVwb0VhV2E2OGNUYnJYS0JtVEZPSXZNbm13ZW9NUVY4aGpCZnplaXVfYnVpN2pHMXN5X1BQbUtVcVJYWFFOT191OXVHRllHS3hzbUVmdk1ISnAzNHNwVmowR2xfbnFRa1RQd2hqUzBCY1FGU3JweTViclQxbU5LRXNURG1wTGJGVEtodThRdXg3TnpKTVpGZmJsNUVRM1gweWI1Zk1KQ0JZcFAwa0plT0NSUUpLWjhaRE1jZjRrcFA5Vk1CVmJhNEk5c1g5VmQyQ1NRblhzRVIxWUpvUkNyTkJiZ3Nkb2V6dU1NRmRzSU4yX3FZRTZv?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "HAL vs BEL vs BDL vs Mazagon Dock Shipbuilders: Best defence stock to buy? Know experts' views, target price, stop-loss - Livemint",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: HAL, MAZDOCK, BEL",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "HAL",
+        "MAZDOCK",
+        "BEL"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQX0Y4clJobVR4Ti1aMjJCd1pKTUc1RG0yMzZmX2dsR0ktYlNRZEltWHN5d2RCM05zN1VxRHU0clRwLTYtVWlXa01ucy1MY25YYjZNcGZOVFhxZ2JUZHRUOVBzNGV1NDRiQm9HQlJhZXZUWEJuVURBeFk2eVlLcUIyQi0tYmJMWGpQNzRsQ05HM0NJZlRvckV4MXhpcFhhazVLM3NhSzgtSWVGYzg4RTY4ZTZOV0FvNVhWVHBKbjFYcElMMU1kMFJPT1pCTmpWNVRiYW1lQlJXaG85aHFBaU1zU1hmOGdWY2pkb05pUlY5cnhrMkFFNC0yYm5vNVZNQWNVM1EwcUpETFk1XzFSZ0NnR9IBlgJBVV95cUxPUlZsZ0hIRmp0ZUJaV3Q3VEhWclZic1pDa2RWS2g3eVZXVmU5OEp6ZTZDS0hKaExwdlhNazhZSk9lV1JkUW5JNkNFRnltOWhDR2hqMzh3dGpnb01pV2E5T0JOVU95dnlnSTdBYkNwME1LVDRsQmRCa1hBN3lXcW1Gc3ZSWXQ4ZmtWdDNCTmM4ckg5aW9CRUxTclBGVV9mcUNNdkQ2amNmd0phOUd2UjB5eXhKY2IyZkVDUEZiRWVGaWJiY3NTSGlUWmNZTlhDUWw3T2hyazA3TjFQUm0tM1hpaU1kTm1LcndhU3pSNUlBNlJtOU14eTZuUEx0TWNYMmQtOUoxanBHZGtwUHBrQlYtTUE3MjYxQQ?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "NHAI terminates Reliance Infra's contract for Chordaha-Gorhar highway in Jharkhand, five years after missed 2021 deadline - PropNewsTime",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: RELIANCE",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "RELIANCE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWnJkbTJVOGo1Ql8xdUxSeHpsenNDTkE1eDFqa0NsWGZlUGRHYUhQNVF3M1NVbk1abnFrS0lEa3F2QThiNU5GV2F4WGFDOVBFekVJVldDTk9SUGVpaENFVXlZZmZnY24wVDR2eXdXQWlqcFFuRnJfOU1PYTE1Yy1oSEZtc3gzbXZGY3Z4YWVmU3Q1R1V5aXVDTUZUWFNUN3dWUTVxQnRrYUFHWkF2XzdrOWZYbGtEdHZrVGhoRFRfcU1leGd5SFJfV0JOZUxVY2swci1INHBYMnJ4SjNpd1VMZUx3R3JCR0kyRGdJTGJFeW1TWnpRczB6bXkzS0Y1el9veUE?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "NHAI Terminates Reliance Infra Contract Over Delays in Jharkhand Highway Project - Jharkhand State News",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: RELIANCE",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [
+        "RELIANCE"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnhJakx6NXh6N0g3Zi1HaHBKM2w2Rlg3bllTaDg0ZWNVdElWQ01xTF9GbjdsYkV4UDY5OTgzSDFOSU9IdXNIM0RXNGgtSjZDa0xzdUtOS0prckc0OTVkYlQ0RWY2TzE1SzhSMktzU1pIWEFobVFESDVfWV9UMF93QWxreFFlNks4SWRXdUIwM1IzSUdFOFhRLVNQZXZKYnpvbG5NWm1ZX0JWZFBycUs3SmR2T3ZhQ3p2eS14b3lSVXBCTGdlQldUVElkWDdpdkRlZ3U0?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "Hazoor Multi Projects wins Rs 17.94 crore NHAI toll contract - scanx.trade",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOENJaTFSSUkxdzNOQi1rNnhwZ0RjT1kzQkdjR0NvM0FUX05vU3N6QUQ4ZzBEXzcxaDJvZmYwMWtaTEpDS3FodURHVllRaHJjTDN2eGpSWWtNSHNNdVdoQV8yenVjOEw2MS1nTlVJdmxab3pyVFBXY1BYZ1FTaC1lWVRuS3VQREloYVdKSzRTSlhpR1N5b0hUM3lWYXVxVjVFVGNhWTl3bHRwd0dmTDBUY2xXa2NOeHdORnN3WQ?oc=5"
+    },
+    {
+      "date": "21 Dec 2026",
+      "category": "General Policy",
+      "title": "From reducing oil imports to farmer prosperity: Sh. Hardeep Singh Puri launches first Flex-Fuel passenger vehicle - Press Information Bureau",
+      "minister": "Union Executive / Regulatory Body",
+      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
+      "stage": "STAGE 1",
+      "badge": "badge-cyan",
+      "dynamic_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ReUhRNDh6YUlSYkp6VkJ4Wm9Sc3VmMEZIUHVXN2FsMzQtMDVSM1ZTTV9tVXgzX3o2RmpXZ1UtMkF6dEg0TXVfRDRCSnBaVXZUc0xhNzFtenJNZmdtd3dMa2VJZjI3QVpH?oc=5"
+    },
+    {
       "date": "18 Dec 2026",
       "category": "PLI Allocation",
       "title": "Premier Energies, Waaree Energies shares plunge up to 10% as PM Surya Ghar portal halts new applications - ET EnergyWorld",
@@ -1656,172 +1828,6 @@
         "DIXON"
       ],
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb2RTYlloLUVwYTIwdG9MZXZ3TGF2QWNPX0hQRUVEUGtDYU9Td1hlUnExOHg2dVVqUjdZNkE3SllYUjlJOHlKcEtwdnBGY0s0QTlRUFBZejc0WW1OUDIyak1kUzRRNXpYME5POFpneTFwT1NDemdjQkJpMkowMVlVTkpEbGpNcXg4RG9BNTRDNnRzd2w5SXZxLWwyemtBRmlQNmxhMF8taFZ2dw?oc=5"
-    },
-    {
-      "date": "03 Dec 2026",
-      "category": "General Policy",
-      "title": "MNRE introduces standardised nomenclature for solar cells - Renewable Watch",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjMxWm9kOFZYdGFzUWpnSjhYMVp2WTR6WV90d2M4Y1hsdEtxczZOS2R3R3djZHI1MjJGZVI1bmtrZ0sxSmZmbWdTU3BlYVpDMEF3cGlUUXMwT3I5UjdMOWp6dDRVQUdSTzR6cjdWT08yakowcW5QUy1Rd1A3WjRTdERLSGNYT1M2dGNqTUVaUnB1Ymt4WC1KcFBVMFJsZw?oc=5"
-    },
-    {
-      "date": "03 Dec 2026",
-      "category": "General Policy",
-      "title": "Waaree Energies, NTPC Green, KPI Green Energy: Here's how renewable energy stocks are performing on Dec 2 - Upstox",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: WAAREE",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "WAAREE"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaU11b2dnSEozQ2hVeXM4NWlUVGpZN0lOSmNqUloxdEFEaDVabUkxRFRVSWJEeUVPZm8xaFlHZDVIWUxva2NXMzdXQ25ybXFlbzBocGYzZVYxaHBJU2FJY1MtUEtyanpxbnBlU3JWMDFKNkFBb3ZqM3NmODBXMjhtcjhhSml0LXR4YmxxZ0JoTEU1SG1lMUxhSXZlSk1GMWF2LVltZ2VMS09GZkFIMmJjQ2xJSmJDTUdyVmstODFYdFlqdEZLTW5VeUM4SWNySUdpZzJqVmtERjFMUEg1MGN6UzRNckJoNDJNUUNkRzJReUFFS28?oc=5"
-    },
-    {
-      "date": "03 Dec 2026",
-      "category": "General Policy",
-      "title": "Govt Rules Out 10% Green Hydrogen Mandate for Oil Refineries, Cites Higher Fuel Costs: MNRE Secretary - KNN India",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV2ExbFA1Mjd6b3oxZnpJTDZ4T2FFaG9SRFlfdUNOTWI0TmV5cW9BNjduSHFnRFl5STNRSk5lOTY1NGZaSXotTVdDd1pQWFBiZXJ1Z3BiUWxQalk4NmkzNnlBM0pHbzhZMjR5MjhqaTFHdzNLc1Q4TzBlODdPdl9NSXFHcnlQbGIzR1Z5RlFNcGloeXdzaUYtV284b192dFRvcFBRanlqRGlCSTlLNGxrQkczc24tU0hLSTFTS0Z2dGxhS0d2bDdPdVQ1blNoLUdxS3dja1NzWnI3aVFVWDc0?oc=5"
-    },
-    {
-      "date": "03 Dec 2026",
-      "category": "General Policy",
-      "title": "Ashoka Buildcon Jumps 14% On ₹866 Crore NHAI Order Win - Kotak Neo",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGNhRi16Qjc4VlJ3S0xPNnItb0VDOEc1N2xhUTNTZFp3V0cwNjQwTXpxeGdKUldMV0tuS0I3c3lfZzNfbEJOWlRZMm9VU2NtUF9feExNcDFsVktjNlB1VzZBOG1fSm9oUjJ3c3d5N0RPRHgtOTlyUFJxbEcyNXMtOHA0eVNCTm5JSlhxZWFWZFlsZlM2RS04Wg?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "Visit / Inauguration",
-      "title": "Railway Minister Ashwini Vaishnaw inaugurates two rail sections in MP | Akashvani News - News On AIR",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-stage1",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOXzc1WS1QajVhTDA0VWpNS1FOdWR3YU5YZGdTek5MYTJKekY4YTg5aXpQMUZKMDFSZTBkcG9TVXlDR25aRFY0U1hHRmNjQXdJUWtSOG9QbnMzaDZVX2FGbTF3bEVEZk1hRnBHbFU0TWFiTUdnM3JWUEZqbDFiMlNrVFRQWnJsQUk4RHBDYUZWUmZwQVlKR1FnVGlOSQ?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "General Policy",
-      "title": "Waaree Renewable Wins 120 MWp Solar Project Order - Construction World",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: WAAREE",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "WAAREE"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS1hCVkpXaDJRSUNLV3NIeHlDODJWejRNMFo3QnNHMG5MUVVvZGxTMW9hRWNYRXZ5XzI2ckNGdDRvejdZNTd6MGpZSTFaY09waXFuX3EtV1BMOWpfbnpFcGZ5Yk9LSXgxblVKVmNWVUdDSl9PN1o5a0d1X3M3QUJYaWgyeFRYLVdPS1lIOEtQbVZZOFJ0N3g3UHdDMy1CUVhLQ3JoUkFSUXNYUUp1ZkUya1VXLVlPN1M3eDlWOXk2bEdJNm1uMjQ1el9XN0tlQ3kyb0g5ZQ?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "General Policy",
-      "title": "Govt to push for 10% green hydrogen use by oil refineries: MNRE secretary - Business Standard",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX09FV3VDYmdLZXRzdnVocjBrRUhpWW9rak1nbVBuZDBMUmctVXlFRm5veHRZV2JIMzR2U1BTZEpEMEFoX0hUS3BCa2ZBdHp6dTlDYnROUTFLTGRZQ2VreTd5ZXkwNFY0RjVZSERncU1HN25pdWQ5bTd3ODZYVi1Ia1hBR0twN1BhU2tqVW5fTHJRU3U1cjE0VXluaGNzcHp2RWxPWHYyYmNmQjVKa3UxVGRpWFdxUXQ3b3BFTzlmVjRGNW45SFZXZUs1RTJMWWxjeHBmeFNR0gHbAUFVX3lxTFBmNlRCbmtyT19Fdngzck56SXN3cEpXZWdib0EycXFZLUpiQlpKLUl2bkdSMmQ3N0FqNWJEaDBLVzJmQmxxaDRrV2hpLUVNQTZMVlRKRndWekZLaVN3eW5wOGRHZDRzQ2IxS0ZXc3VGaFBSLVE1QktFZEtsYTVKZEJ2TDdKeThNbkdrN200eXVlcXRWeElDalpZOEtvSkRfMk1zSGNIQTZSQk1NaHhQeDd1MU53eGRJWVhsVFBDeWlnQ2l4Wl84NmxTT1BGcEZMdHk1YW54S0JPcmpJcw?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "General Policy",
-      "title": "HAL Stock Price Hits Fresh 52-Week High of ₹5,430.50 Amid Defence Order Prospects and Manufacturing Expansion - Kotak Neo",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "HAL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYTZsMXcyUEtsM3drRGFuck1XZHFjSXVFUTVOVjVvWDF1Xy16MHZrRXRXNDZYbVZTUDRodVgxNUNIU3ZvbkNSdlpiX1R6MU1ZV0daQUxKV1RmOS1Jckt3Q0ZIbkZPY0VHME9CaFdacy1KX2dIbzM3OGVSckdNZWFXeGVNVlE3MGl4c0FKNDRGdnFZSW8yVmtTaVFNXzhQcUlpTW1iTWVaa3hRcUlnU0hSV3FZY29lWXAwUjVnOTZFOVNfcDlTYXFOLW44dnFmcWM?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "General Policy",
-      "title": "Elara expects defence order inflows to pick up in the second half; HAL, Solar Industries top picks - CNBC TV18",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "HAL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYlJhNmE4MlJ6RWt6a25KX1RQbTh1eFpUdnFFX3lJQkxJNDZhc2pxbl9QTXRBZWtsWnl3WjRiWmlDMGp2NlpyLV9SOTlmanI5bnNfWnVnVXpaMnVHeGptVmpfTVNDTnN3MDFWV0ZneGZ0OFNlWEtvMmk4UjQxZW5HTzgxMm92U0NxSENJdzFBQ3lGMlFsdTJ6M2o4RlRwMW9GTFlEd1BuN2JVLWZQSW41NEY5ekdfRHNsWGl5VjZ1XzFVdzNrSlRXaUgybXR3aGdOT1VSY0RkY0plMHU5OTl2S1hFb0ZITWpLbFVOYVNwdTg4bGhwM21aVTFCZHBkbDJnN2fSAYcCQVVfeXFMT3hOY3lHYTNCR2p4RXpUcFdzLTRseDhscF9XY0FFSVkzLWVhY1M1ajRSTFNDMlFKWlVrQi1wS2dIYWFoN0RNLUpuamtMZFg0SGNuQ2VBdjVva0xUamFDMDZtM0VTMTk0RHF5NDNCVDVzdk4tZHdUMWNtTUtQejhiQjY2MGdlc0Z3Q2xZV2JlRmRZMlh4NkRCVU5IYWpUV3NFQVZicDZFNGs1bzg5VE5tZ0lWOFpVS0JheXh3RURXWVRBVlRxaEN6cEs2SWZkRS1FUmlaR0ZUVUVWeVNGaHNsLUtZQ3hqZmxiSHlwRHBiN0xXOGpTSFNUd3hadEZwZXJwcXpZeDJuNTQ?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "General Policy",
-      "title": "BEL Share Price at ₹410.65 After Volatile Defence Trade - Multibagg AI",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: BEL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "BEL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHE5LUxIWHg2Tkh5QW8wcnFucVlRWXY1eTB6RDlQbGhSX2EwMjZxTDhXOXJrcmVoSXlIU0w0RmdPWUhLM3N0dTh1RDJsbmVCRWVvZkxVQ3ZlaXI3MnZGX2FqMWlNYXNlbnpNZm9FckRPNUtLRDg4dzRRQTZuci1fRjR1RkkwQy14U0hCRWNuSi1HMk4wcWx3cHFtXy1QUQ?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "General Policy",
-      "title": "SC upholds HC order quashing termination of Tata Projects' NHAI contract - Business Standard",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSXAyQWhhZ1dpYkdlSFpFZ190bk5PakpwNVQtTG5COEZ3WHE3czdGYWtTdWlaQ3VLQmxxVWI0X2RYcUk2MUdHQlBoUkxmWHNHLS1EVWdmYVpCcV9aSS1aTVYyMlNlRElzX0ZfZU40cmxTLUVXMEdjekNwRG1yR0k4VVVsN2dPWVZ6NnkxWnJzbm51RFRWVGJVa1Y0cXU3MGtkdUF1QzJrRDR2ckNFeUg0M1MxYndEVFY2aU1JRUZvQTFaOTFaVW1mOUZsSWJoNENOYXfSAdcBQVVfeXFMUG9sdXBfVGJpNS1hdkNpRkJlcmxldFh6eDlGc3ZiWFd4NkJsYlRYVHFENmVrS1VWd3U0dUVPUG9tZFA1cTR4cmgta1h2d0dPTURxRmE0NmhqTDQ2OTNPZ0tKanhkMU5WWTR6Qnp5VDM5VTRQVGdyLTA2SUhWbHh3eE9TYVowYlJTZl94YVJ5Rl9Za3RCTGx6cW1fY3dGT2Q5c19yVDBXcko4LWJSTUV3T3FTV25sYnVDT2pZQ1FHdFpNQkR5RWtQNGFjWVo1QVNpVG5pdUxxNkU?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "General Policy",
-      "title": "Supreme Court rejects NHAI challenge to Tata Projects' Rs 940.68-crore highway contract termination... - Moneycontrol.com",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: HAL",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [
-        "HAL"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWkhkazBVOUZFMUNISFpyWTN1NE96REdQbEdYTFZTdGRFblRwV0R6cmpIb0VKOXBMM2FkU0JlM08xcHFOVVNaWklDMmtKN2dzOWpMVG1JS1dqenlELXpZU2N0a2gwNzNJNWk4MXBjTElXeXpYeFd5RkFicDB6c0k4RDd6MWJxRW1VdWhsSGo3YkNSa18ydlZYMGRQZDhHQ1EzWS1UdUl5MF9xV0x2UXgxejd5b3VmWUtEckRrMG1GRlNFR0RHVjBlT2pNV242dzZ6SUxHdEhKb1VxV3ZEaEg4QjhsbkoxTEhpY1hFZi1vczdWOG00Mi1j0gH8AUFVX3lxTE5LWjl6cUV0Wkw3OHl1RDkweW5wemVzeHdheVdYVU83RjhhanlSa0J4dEhURWVCcnM4UVhJVHdDck53d25zRVB2dXRtVjhUTkxaZlIxYTFIRThRQWVUR1J3RnlVRGdzSkpFcDBXWXJxc3BHQ1JrSk5kVW1heHRjcVpVelloOEdsMnhzZ2dzMjkyeGhaUzlZbF9YOFcwMGZHSEVfVklkT1paVVlrU0J0TVRqZXFrNFRPUURKemFGSVBoaUFjNk5UNzE5VzRsUHFTbUpvUm5Ic3RxYjBlTUdEcVVkemFYQnRlTXI5Y0xPQTNjUkJuUHJORTBXMTk2Sw?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "General Policy",
-      "title": "E20 Fuel Policy: Who Really Benefits From Ethanol Blending? - Frontline Magazine",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnMzcUZNV0FyamdaXzRHMGlXSU11ZDlfcnRWR1hWa0VscVRodzFGcmtzdVdZXzl6QUt6YVZfeFFmWGNyU0tsQjNEZHpETFc1dWZDVGx6amZFbV9DMlRsd0hUZ3ItbksxODB5Qzdfb0dMcTl5YlFrc01ISUd5NVNBRXota1J4VE81d3dFb0RwRXIyNHU3QmFSaE5nT1VPTnBJUUHSAagBQVVfeXFMT2ZEYUItX1l1N1ZBZHo5UDdsTW50NUVZM1M5eTdmX1F0NjJJUFotX0lBTTF3NjFtV3JKUE9pUHJDa3F3WXdfQTJWUVNsaFh4dDcxblJZMnZMV1Y1VlpJdXBiZTVrci11cWtrLTJTbFY5QV9VSlhjZURmVUdGSW05TDg3a0d4YnhxV1pqTU9UNENTWWVTc1EwZnAzQUp2Q2JaTGg5cjZGQllX?oc=5"
-    },
-    {
-      "date": "01 Dec 2026",
-      "category": "General Policy",
-      "title": "After E20: India's Ethanol Blending Programme Next Phase - CEEW",
-      "minister": "Union Executive / Regulatory Body",
-      "impact": "Dynamic alert flagged. Sensitive tickers: Cross-reference sector exposure",
-      "stage": "STAGE 1",
-      "badge": "badge-cyan",
-      "dynamic_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoODV1Z2xzS3ZpTVNjOXZVeXE4OUpWeHBLUF9ZaUs1Q2JnQTViYUVaaEpTdnUyUFZwX2ZYZUxBV3ItQ0Q1OXo2aVdJdmtxdzZDQnlxQ2tUbm1qWWswYVU4S0E0VFFtT28wcUlVbk1KZ1RRV2UzQ184?oc=5"
     }
   ]
 }
